@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search and view details of movies using OMDb API.">
+  <title>Movie Search App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Movie Search</h1>
+    <div class="search-box">
+      <input type="text" id="query" placeholder="Enter movie title">
+      <button id="searchBtn">Search</button>
+    </div>
+    <div id="movies" class="movies-grid"></div>
+  </div>
+ 
+<div id="movieModal" class="modal" role="dialog" aria-modal="true">
+  <div class="modal-content" id="modalContent"></div>
+  <span class="modal-close" id="modalClose">&times;</span>
+</div>
+  <script src="app.js" defer></script>
+</body>
+</html>
